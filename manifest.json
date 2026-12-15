@@ -1,18 +1,19 @@
 {
   "name": "Балумняшка Тренажёр",
   "short_name": "Балумняшка",
-  "start_url": "/balummyashka-trainer-2-kl/",
+  "start_url": "./",
+  "scope": "./",
   "display": "standalone",
   "background_color": "#ffffff",
   "theme_color": "#4a90e2",
   "icons": [
     {
-      "src": "ikon-192.webp",
+      "src": "icon-192.webp",
       "sizes": "192x192",
       "type": "image/webp"
     },
     {
-      "src": "ikon-512.webp",
+      "src": "icon-512.webp",
       "sizes": "512x512",
       "type": "image/webp"
     }
